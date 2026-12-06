@@ -8,3 +8,16 @@ wheels/
 
 # Virtual environments
 .venv
+
+dbt_analytics/profiles.yml
+
+
+cat << 'EOF' >> .gitignore
+
+# dbt artifacts & credentials
+logs/
+target/
+dbt_packages/
+.user.yml
+profiles.yml
+EOF
