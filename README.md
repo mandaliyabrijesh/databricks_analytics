@@ -345,9 +345,9 @@ Warnings (rather than errors) on `accepted_values` mean a new store or country g
 > **Add your screenshot or sample rows here.**
 > Suggested content: the `gold.gold_items` table (showing `dbt_valid_from`, `dbt_valid_to` and `9999-12-31` for current rows), and/or the `silver_salesinfo` result.
 
-```
+
 ![Gold layer output](docs/gold_output.png)
-```
+
 
 ---
 
